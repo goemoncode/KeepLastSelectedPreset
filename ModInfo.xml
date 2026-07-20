@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+	<Name value="KeepLastSelectedPreset" />
+	<DisplayName value="Keep Last Selected Preset" />
+	<Description value="Keeps your last selected custom preset when switching from Continue Game to New Game." />
+	<Version value="1.0.0" />
+	<Author value="goemoncode" />
+	<Website value="" />
+</xml>
